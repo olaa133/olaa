@@ -1,0 +1,18 @@
+#ifndef FURNTCPTERVER_H
+#define FURNTCPTERVER_H
+
+#include <QObject>
+
+class FurnTcpServer : public QObject
+{
+    Q_OBJECT
+    
+public:
+    explicit FurnTcpServer(QObject *parent = 0);
+
+signals:
+
+public slots:
+};
+
+#endif // FURNTCPTERVER_H

@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>../sucai/images/off.png</file>
+        <file>../sucai/images/on.png</file>
+    </qresource>
+</RCC>

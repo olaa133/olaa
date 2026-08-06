@@ -1,0 +1,58 @@
+<RCC>
+    <qresource prefix="/">
+        <file>images/14.ico</file>
+        <file>images/bfzn_001.png</file>
+        <file>images/bfzn_002.png</file>
+        <file>images/bfzn_003.png</file>
+        <file>images/bfzn_004.png</file>
+        <file>images/bfzn_005.png</file>
+        <file>images/bfzn_006.png</file>
+        <file>images/bfzn_007.png</file>
+        <file>images/children.jpg</file>
+        <file>images/children.png</file>
+        <file>images/choufeng.png</file>
+        <file>images/chushi.png</file>
+        <file>images/didang.png</file>
+        <file>images/gaodang.png</file>
+        <file>images/GEM邓紫棋 - 龙卷风.png</file>
+        <file>images/icon.png</file>
+        <file>images/last.png</file>
+        <file>images/minus.png</file>
+        <file>images/next.png</file>
+        <file>images/off.png</file>
+        <file>images/on.png</file>
+        <file>images/open.png</file>
+        <file>images/Pegboard Nerds - Disconnected.png</file>
+        <file>images/plus.png</file>
+        <file>images/power.png</file>
+        <file>images/Robert Miles - Children.png</file>
+        <file>images/smartHome.ico</file>
+        <file>images/smarthome.png</file>
+        <file>images/songfeng.png</file>
+        <file>images/sound0.png</file>
+        <file>images/sound1.png</file>
+        <file>images/sound2.png</file>
+        <file>images/sound3.png</file>
+        <file>images/start.png</file>
+        <file>images/stop.png</file>
+        <file>images/switch_off.png</file>
+        <file>images/switch_on.png</file>
+        <file>images/timg (1).jfif</file>
+        <file>images/timg.jfif</file>
+        <file>images/voice_close.png</file>
+        <file>images/voice_open.png</file>
+        <file>images/zhaoming.png</file>
+        <file>images/zhileng.png</file>
+        <file>images/zhire.png</file>
+        <file>images/岑宁儿 - 追光者.jpg</file>
+        <file>images/岑宁儿 - 追光者.png</file>
+        <file>images/朝晖小公举 - 班得瑞 - 雪之梦.jpg</file>
+        <file>images/朝晖小公举 - 班得瑞 - 雪之梦.png</file>
+        <file>images/陈一发儿 - 童话镇.png</file>
+        <file>images/大壮 - 我们不一样.png</file>
+        <file>images/雷军 - Are You OK.png</file>
+        <file>images/李健,孙俪 - 风吹麦浪.jpg</file>
+        <file>images/李健,孙俪 - 风吹麦浪.png</file>
+        <file>images/杨宗纬,叶蓓 - 我们好像在哪见过.png</file>
+    </qresource>
+</RCC>

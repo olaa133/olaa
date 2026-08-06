@@ -1,0 +1,41 @@
+#ifndef VIDEOGUI_H
+#define VIDEOGUI_H
+
+#include <QWidget>
+#include <QMediaPlayer>
+#include <QDir>
+#include <QFileDialog>
+#include <QMessageBox>
+
+namespace Ui {
+class VideoGui;
+}
+
+class VideoGui : public QWidget
+{
+    Q_OBJECT
+
+public:
+    explicit VideoGui(QWidget *parent = 0);
+    ~VideoGui();
+
+private:
+    Ui::VideoGui *ui;
+    QMediaPlayer *mPlayer;
+    QString mDuration;
+    QString mPosition;
+    QString filePath;
+
+private slots:
+    void slot_stateChange(QMediaPlayer::State sate);
+    void slot_durationChange(qint64 duration);
+    void slot_positionChange(qint64 position);
+    void on_btnOpenFile_clicked();
+    void on_btnPlay_clicked();
+    void on_btnPause_clicked();
+    void on_btnStop_clicked();
+    void on_btnSound_clicked();
+    void on_sliderPosition_sliderMoved(int position);
+};
+
+#endif // VIDEOGUI_H
